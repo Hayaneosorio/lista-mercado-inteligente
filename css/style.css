@@ -1,0 +1,168 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: var(--fonte);
+
+    background: var(--cor-fundo);
+
+    color: var(--cor-texto);
+
+    min-height: 100vh;
+
+}
+
+/* =====================================================
+   CONTAINER PRINCIPAL
+===================================================== */
+
+.app{
+
+    width: 100%;
+    max-width: 800px;
+
+    margin: 25px auto;
+
+    padding: 0 18px;
+
+}
+
+/* =====================================================
+   CABEÇALHO
+===================================================== */
+
+.header{
+
+    text-align: center;
+
+    margin-bottom: 16px;
+
+}
+
+.header h1{
+
+    font-size: 2.1rem;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+.subtitulo{
+
+    color: var(--cor-texto-secundario);
+
+    font-size: .95rem;
+
+}
+
+/* =====================================================
+   DASHBOARD
+===================================================== */
+
+.dashboard{
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 16px;
+
+    margin-bottom: 16px;
+
+}
+
+/* =====================================================
+   BARRA SUPERIOR
+===================================================== */
+
+.barra-superior{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-bottom: 20px;
+
+}
+
+#pesquisa{
+
+    flex: 1;
+
+}
+
+/* =====================================================
+   FILTROS
+===================================================== */
+
+.filtros{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+
+}
+
+/* =====================================================
+   LISTA DE PRODUTOS
+===================================================== */
+
+.lista-produtos{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding-bottom: 40px;
+
+}
+
+/* =====================================================
+   SCROLL
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width: 8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background: #C9CDD5;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background: #AEB5C1;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background: transparent;
+
+}
